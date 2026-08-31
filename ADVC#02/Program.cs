@@ -48,6 +48,7 @@
             #endregion
 
             #region Task 3.2 transform products using fun
+
             Console.WriteLine("\n--- Summary List ---");
             var summaryList = TransformProducts(catalog, p => $"{p.Name} (${p.Price})");
             summaryList.ForEach(Console.WriteLine);
