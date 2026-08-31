@@ -20,6 +20,7 @@
 
             #region Task1 smart product search
 
+
             Console.WriteLine("--- Electronics ---");
             var electronics = SearchProducts(catalog, p => p.Category == "Electronics");
             electronics.ForEach(p => Console.WriteLine($"{p.Name} - ${p.Price} (Stock: {p.Stock})"));
