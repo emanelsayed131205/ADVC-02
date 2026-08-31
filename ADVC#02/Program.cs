@@ -68,7 +68,8 @@
             #endregion
 
             #region implementation 
-            // Task 1
+
+         // Task 1
         public static List<Product> SearchProducts(List<Product> products, Func<Product, bool> filter)
         {
             List<Product> result = new List<Product>();
