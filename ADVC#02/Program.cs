@@ -39,6 +39,7 @@
             #endregion
 
             #region Task 3.1 print reports using action 
+
             Console.WriteLine("\n--- Short Report ---");
             PrintReport(catalog, p => Console.WriteLine($"{p.Name} - ${p.Price}"));
 
